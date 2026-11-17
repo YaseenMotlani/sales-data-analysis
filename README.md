@@ -76,6 +76,70 @@ The project aims to transform raw retail data into meaningful business insights 
 - `processed_data/sales_clean.parquet`
 - `processed_data/inventory_clean.parquet`
 
+## Phase 3: Exploratory Data Analysis (EDA) — Completed
+
+### Objective
+Analyze the cleaned sales and inventory datasets to identify business trends, product performance, category performance, return patterns, and inventory-related issues.
+
+### Dataset Used
+- `sales_clean.parquet`
+- `inventory_clean.parquet`
+
+### Analysis Performed
+
+**1. Overall Sales Performance**
+- Analyzed total sales records, revenue, quantity sold, and Cost of Goods Sold (COGS).
+- Calculated estimated gross profit.
+- Compared normal sales and return-marked transactions.
+
+**2. Monthly Sales Analysis**
+- Analyzed monthly revenue, quantity sold, COGS, and estimated gross profit.
+- Identified the highest and lowest revenue months.
+- Compared monthly sales performance.
+
+**3. Category Performance Analysis**
+- Compared product categories based on revenue, quantity sold, and estimated gross profit.
+- Calculated gross profit margin for each category.
+- Identified top-performing and low-performing categories.
+
+**4. Product Performance Analysis**
+- Identified top 10 products by revenue and estimated gross profit.
+- Analyzed products based on quantity sold.
+- Compared product-level sales performance.
+
+**5. Returns Analysis**
+- Analyzed return-marked transactions and returned quantities.
+- Calculated the percentage of return-marked records.
+- Compared normal sales with return transactions.
+
+**6. Inventory Analysis**
+- Analyzed inventory by stock status.
+- Compared stock quantity, stock value, and stock cost.
+- Identified negative stock and negative cost records.
+
+### Key Findings
+
+| Analysis | Finding |
+|---|---|
+| Monthly Sales | December 2025 recorded the highest revenue. |
+| Category Performance | Scholar Footwear Trailblazer recorded the highest category revenue and estimated gross profit. |
+| Profit Margin | Scholar Footwear Sandals recorded the highest gross profit margin at 55.80%. |
+| Product Performance | PROD-140871 recorded the highest product revenue and estimated gross profit. |
+| Quantity Sold | PROD-100805 recorded the highest quantity sold with 1,226 units. |
+| Returns | Return-marked transactions accounted for 5.96% of total sales records. |
+| Inventory | Full Price inventory had the highest stock quantity and stock value. |
+
+### Important Observations
+- April 2026 contains partial-month data, so it should not be directly compared with complete months.
+- The `Reason of Return` column was completely empty in the original dataset.
+- Negative inventory quantities and costs were preserved for further investigation.
+- Actual expiry dates or batch-level expiry information were not available, so expiry risk cannot yet be confirmed.
+
+### Phase 3 Status
+**Completed**
+
+EDA helped identify important sales, product, category, returns, and inventory patterns. These findings will be used in the next phase to create visual representations and understand business performance more clearly.
+
 ## Project Roadmap
 
 - **Data Cleaning:** Investigate missing values, validate data types, and handle data quality issues using appropriate business rules.
